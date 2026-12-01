@@ -1,0 +1,13 @@
+receptor = data/02_Docking/1hsg_protein.pdbqt
+ligand = data/02_Docking/1hsg_ligand.pdbqt
+
+center_x = 13.26
+center_y = 22.56
+center_z = 5.56
+
+size_x = 22.0
+size_y = 22.0
+size_z = 22.0
+
+exhaustiveness = 8
+out = data/02_Docking/1hsg_out.pdbqt
